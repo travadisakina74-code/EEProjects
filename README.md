@@ -1,8 +1,13 @@
 Engineering exploration Projects 
+
  Team members
+
  Sakina Travadi-266109005
+ 
  Shlok Chavan-2661090
+ 
  Tejasvi Bagadi-266109022
+ 
  Sashank More-266109085
 
 Project 1: Electric Diya Making and designing a simple yet creative Diya by using Recycable and reusable materials
