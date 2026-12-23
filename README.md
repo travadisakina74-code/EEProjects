@@ -16,5 +16,6 @@ Project 1: Electric Diya Making and designing a simple yet creative Diya by usin
 
 
 Project 2: CAREBOT a Robotic arm used by elderly people that can lift light weight objects 
-![Uploading image.png…]()
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/79d11f5b-1dd2-453e-a13e-0f3d46db530b" />
+
 
